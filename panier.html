@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Mon Panier - Bois de Chauffage</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🔥 Bois de Chauffage</h1>
+            </div>
+            <div class="nav-right">
+                <div class="cart-icon" id="cart-icon">
+                    🛒 <span id="cart-badge">0</span>
+                </div>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html#accueil">Accueil</a></li>
+                <li><a href="index.html#produits">Produits</a></li>
+                <li><a href="panier.html" class="active">Panier <span id="cart-count">0</span></a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Cart Page -->
+    <section class="cart-page">
+        <div class="container">
+            <h2 class="section-title">Mon Panier</h2>
+            
+            <div id="cart-items-container" class="cart-items-container">
+                <!-- Cart items will be loaded here -->
+            </div>
+            
+            <div class="cart-summary">
+                <div class="summary-card">
+                    <h3>Résumé de la commande</h3>
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Sous-total:</span>
+                            <span id="cart-subtotal">0.00 €</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Livraison:</span>
+                            <span>À calculer</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <span>Total:</span>
+                            <span id="cart-total-price">0.00 €</span>
+                        </div>
+                    </div>
+                    <button id="checkout-btn" class="btn-primary btn-checkout">Passer la commande</button>
+                    <a href="index.html#produits" class="btn-secondary">Continuer les achats</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Modal -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content large">
+            <span class="close-order">&times;</span>
+            <h2>Informations de Commande</h2>
+            <form id="order-form">
+                <div class="form-group">
+                    <label for="nom">Nom complet *</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="telephone">Téléphone *</label>
+                    <input type="tel" id="telephone" name="telephone" required>
+                </div>
+                <div class="form-group">
+                    <label for="adresse">Adresse de livraison *</label>
+                    <textarea id="adresse" name="adresse" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="code-postal">Code postal *</label>
+                    <input type="text" id="code-postal" name="code-postal" required>
+                </div>
+                <div class="form-group">
+                    <label for="ville">Ville *</label>
+                    <input type="text" id="ville" name="ville" required>
+                </div>
+                <div class="form-group">
+                    <label for="date-livraison">Date de livraison souhaitée *</label>
+                    <input type="date" id="date-livraison" name="date-livraison" required>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Notes (optionnel)</label>
+                    <textarea id="notes" name="notes" rows="3"></textarea>
+                </div>
+                <div class="form-summary">
+                    <h3>Résumé de la commande</h3>
+                    <div id="order-summary"></div>
+                    <p class="total-order"><strong>Total: <span id="order-total">0.00</span> €</strong></p>
+                </div>
+                <button type="submit" class="btn-primary">Confirmer la commande</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="success-message" class="success-message">
+        <p>✅ Commande confirmée ! Vous allez recevoir un email avec les détails de paiement.</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Bois de Chauffage. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="panier.js"></script>
+</body>
+</html>
+

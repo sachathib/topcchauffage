@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Bois de Chauffage - Vente en ligne</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🔥 Bois de Chauffage</h1>
+            </div>
+            <div class="nav-right">
+                <div class="cart-icon" id="cart-icon" onclick="window.location.href='panier.html'">
+                    🛒 <span id="cart-badge">0</span>
+                </div>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#produits">Produits</a></li>
+                <li><a href="panier.html">Panier <span id="cart-count">0</span></a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <h2>Bois de Chauffage de Qualité</h2>
+            <p>Découvrez nos différentes essences de bois à des prix compétitifs</p>
+            <a href="#produits" class="btn-primary">Voir nos produits</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produits" class="products">
+        <div class="container">
+            <h2 class="section-title">Nos Catégories de Bois</h2>
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Order Form Modal -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content large">
+            <span class="close-order">&times;</span>
+            <h2>Informations de Commande</h2>
+            <form id="order-form">
+                <div class="form-group">
+                    <label for="nom">Nom complet *</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="telephone">Téléphone *</label>
+                    <input type="tel" id="telephone" name="telephone" required>
+                </div>
+                <div class="form-group">
+                    <label for="adresse">Adresse de livraison *</label>
+                    <textarea id="adresse" name="adresse" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="code-postal">Code postal *</label>
+                    <input type="text" id="code-postal" name="code-postal" required>
+                </div>
+                <div class="form-group">
+                    <label for="ville">Ville *</label>
+                    <input type="text" id="ville" name="ville" required>
+                </div>
+                <div class="form-group">
+                    <label for="date-livraison">Date de livraison souhaitée *</label>
+                    <input type="date" id="date-livraison" name="date-livraison" required>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Notes (optionnel)</label>
+                    <textarea id="notes" name="notes" rows="3"></textarea>
+                </div>
+                <div class="form-summary">
+                    <h3>Résumé de la commande</h3>
+                    <div id="order-summary"></div>
+                    <p class="total-order"><strong>Total: <span id="order-total">0.00</span> €</strong></p>
+                </div>
+                <button type="submit" class="btn-primary">Confirmer la commande</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="success-message" class="success-message">
+        <p>✅ Commande confirmée ! Vous allez recevoir un email avec les détails de paiement.</p>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-nous</h2>
+            <div class="contact-info">
+                <p>📧 Email: contact@boischauffage.fr</p>
+                <p>📞 Téléphone: 01 23 45 67 89</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Bois de Chauffage. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
